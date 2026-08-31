@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,7 +10,6 @@
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); color: var(--text); margin: 0; padding: 20px; line-height: 1.6; }
         .container { max-width: 1000px; margin: 0 auto; }
         header { text-align: center; margin-bottom: 30px; }
-        header h1 { color: var(--primary); margin: 0; font-size: 2.5rem; }
         .card { background: var(--card-bg); border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); padding: 25px; margin-bottom: 25px; }
         .card h2 { margin-top: 0; border-bottom: 2px solid var(--bg); padding-bottom: 10px; color: var(--primary-dark); }
         .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 15px; }
@@ -252,11 +251,5 @@
                     totalPossible += mark.total;
                 });
                 const avg = ((totalObtained / totalPossible) * 100).toFixed(1);
-                document.getElementById('overallAvg').innerText = avg + '%';
-            } else {
-                document.getElementById('overallAvg').innerText = '0%';
-            }
-        }
-    </script>
-</body>
+                document.getElementById('overallA
 </html>
